@@ -34,7 +34,7 @@ omarchy theme remove blue-hour
 - Bare trees at dusk seen through a wet window, with a last violet glow and one warm street lamp.
 - A top bar in the same deep navy as the windows.
 - Deep navy surfaces, soft cornflower accents, pale silver text, and lamp-gold for warnings.
-- Translucent menus and shell panels, coordinated terminal and editor colors, GTK 3 / GTK 4 styling, and Adwaita icons.
+- Translucent menus and shell panels, coordinated terminal and editor colors, and GTK 3 / GTK 4 styling.
 
 ## Wallpapers
 
